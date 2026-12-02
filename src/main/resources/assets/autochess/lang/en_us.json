@@ -1,0 +1,13 @@
+{
+  "itemGroup.autochess": "Example Mod Tab",
+  "block.autochess.example_block": "Example Block",
+  "item.autochess.example_item": "Example Item",
+
+  "autochess.configuration.title": "AutoChess Configs",
+  "autochess.configuration.section.autochess.common.toml": "AutoChess Configs",
+  "autochess.configuration.section.autochess.common.toml.title": "AutoChess Configs",
+  "autochess.configuration.items": "Item List",
+  "autochess.configuration.logDirtBlock": "Log Dirt Block",
+  "autochess.configuration.magicNumberIntroduction": "Magic Number Text",
+  "autochess.configuration.magicNumber": "Magic Number"
+}
